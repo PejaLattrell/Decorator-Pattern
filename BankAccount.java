@@ -1,15 +1,16 @@
 
-public interface BankAccount{
+public interface BankAccount {
 
     public String showAccountType();
+
     public double getInterestRate();
+
     public double getBalance();
-    public double showBenefits();
+
+    public String showBenefits();
+
     public double computeBalanceWithInterest();
+
     public String showInfo();
 
-
 }
-
-
-
